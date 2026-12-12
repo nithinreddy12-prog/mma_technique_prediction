@@ -1,0 +1,17 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Dataset and intermediate folders
+cnn_dataset/
+cnn_split/
+final_mma_set.v8i.coco/
+processed_test/
+
+# Loose local test images in the root folder
+frame_*.jpg
+WhatsApp Image*.jpeg
+sample.jpg
